@@ -10,7 +10,7 @@ const isCustomDomain = process.env.BASE_PATH === '/';
 const base = isCustomDomain ? '/' : `/${REPO_NAME}/`;
 
 export default defineConfig({
-  site: 'https://rasoolbahadran-stack.github.io',
+  site: 'https://bahadran-fullstack.github.io',
   base,
   trailingSlash: 'ignore',
   integrations: [
