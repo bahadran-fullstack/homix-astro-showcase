@@ -7,7 +7,7 @@
 (Demo)** است و هدف آن نمایش توانمندی طراحی و توسعه یک فروشگاه اینترنتی حرفه‌ای است؛ هیچ
 سفارش یا پرداخت واقعی انجام نمی‌گیرد.
 
-> 🌐 **سایت منتشرشده:** https://rasoolbahadran-stack.github.io/homix-astro-showcase/
+> 🌐 **سایت منتشرشده:** https://bahadran-fullstack.github.io/homix-astro-showcase/
 
 </div>
 
